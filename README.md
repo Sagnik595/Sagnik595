@@ -1,5 +1,7 @@
 <div align="center">
-
+  
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Sagnik595&theme=0)](https://git-wrapped.com/profiles/Sagnik595)
+  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Sagnik%20👋&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20MERN%20Stack%20|%20Open%20to%20Collaborate&descAlignY=55&descSize=18"/>
 
 <!-- <a href="https://linkedin.com/in/sagnik-sarkar095"></a> -->
@@ -12,7 +14,6 @@
 
 </div>
 <br/>
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Sagnik595&theme=0)](https://git-wrapped.com/profiles/Sagnik595)
 
 <br/>
 
